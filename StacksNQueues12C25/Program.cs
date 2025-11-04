@@ -31,8 +31,8 @@
             myStack.Push(3);
             myStack.Push(4);
       
-            Console.WriteLine(myStack.Pop()); //right hand
-            Console.WriteLine(myStack.Peek()); //left hand
+            Console.WriteLine(myStack.Pop()); 
+            Console.WriteLine(myStack.Peek());
 
 
         }
